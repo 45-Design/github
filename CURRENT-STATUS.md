@@ -1,0 +1,2 @@
+# Current status
+2026-12-14: default branch main; public repository, not archived, verified through repository metadata. Baseline recursive tree 1a177ee0d2b708259b3a2563de162208a62903fa, not truncated: README.md, REPOSITORY-STANDARD.md, COLLABORATION-PRINCIPLES.md, all read. No source files or project-specific scope in that tree. Product status, tests and release intent unknown. Public repository: do not add confidential material. Documentation rollout evidence is recorded in central REPOSITORY-ROLLOUT.md; independent recovery and local restore pending.
