@@ -1,0 +1,2 @@
+# Recover and resume
+Read START-HERE.md and all linked role documents on the default branch. Verify current tree and commit; distinguish documented governance from unknown product purpose. Recover next action and approval boundaries; stop before development if scope remains unknown. Record evidence and discrepancies in central rollout. Independent session and local backup restore are required before final acceptance; neither is claimed here.
