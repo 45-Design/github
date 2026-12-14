@@ -1,0 +1,2 @@
+# Start here — github
+Read [repository standard](REPOSITORY-STANDARD.md), [collaboration principles](COLLABORATION-PRINCIPLES.md), and [original README](README.md). Eight roles: this entry; [vision](PROJECT-VISION.md); [roadmap](ROADMAP.md); [decisions](DECISIONS.md); [status](CURRENT-STATUS.md); [changelog](CHANGELOG.md); [next actions](NEXT-ACTIONS.md); [recovery](RECOVER-AND-RESUME.md). Read status and decisions before next actions. Purpose is unknown; no development or release authorization. Public repository: keep confidential material out.
